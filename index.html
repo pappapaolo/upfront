@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UPFRONT</title>
+  <!-- Google Font: Faculty Glyphic -->
+  <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f9f9f0;
+      --ink: #1e1e1e;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Faculty Glyphic", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    /* subtle noise overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIj4KICA8ZmlsdGVyIGlkPSJuIj4KICAgIDxmZVR1cmJ1bGVuY2UgdHlwZT0iZnJhY3RhbE5vaXNlIiBiYXNlRnJlcXVlbmN5PSIwLjgiIG51bU9jdGF2ZXM9IjQiIHN0aXRjaFRpbGVzPSJzdGl0Y2giLz4KICAgIDxmZUNvbG9yTWF0cml4IHR5cGU9InNhdHVyYXRlIiB2YWx1ZXM9IjAiLz4KICA8L2ZpbHRlcj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWx0ZXI9InVybCgjbikiIG9wYWNpdHk9IjAuMDUiLz4KPC9zdmc+");
+      background-size: 160px 160px;
+      mix-blend-mode: multiply;
+      opacity: 0.35; /* This controls the overall visibility of the noise */
+    }
+    .wrap {
+      text-align: center;
+      padding: 24px;
+      width: min(92vw, 720px);
+    }
+    h1 {
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: -0.02em; /* -2% tracking */
+      font-size: clamp(48px, 12vw, 120px);
+      line-height: 0.92;
+      margin: 0 0 24px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    a {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      color: var(--ink);
+      font-size: clamp(18px, 3.4vw, 24px);
+    }
+    a:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    /* optional: nicer hover */
+    a:hover { opacity: 0.8; }
+    /* help mobile tap targets */
+    .link { padding: 6px 2px; }
+    /* prevent layout shift with custom font */
+    @font-face {
+      font-family: "Faculty Glyphic Fallback";
+      src: local("Arial");
+      ascent-override: 90%;
+      descent-override: 20%;
+      line-gap-override: 0%;
+      size-adjust: 98%;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>UPFRONT</h1>
+    <nav aria-label="Primary">
+      <!-- Edit these URLs to yours -->
+      <a class="link" href="https://cal.com/paolo-puglielli" target="_blank" rel="noopener">Book a chat</a>
+      <a class="link" href="mailto:puglielli.paolo@gmail.com">Email me</a>
+    </nav>
+  </main>
+</body>
+</html>
